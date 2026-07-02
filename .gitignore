@@ -1,0 +1,52 @@
+# .gitignore - Pulseboot
+# Solo se versiona codigo, pruebas y documentacion. Nada generado ni sensible.
+
+# --- Python generado ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Entornos (el proyecto es cero-dependencias, pero por si acaso) ---
+.venv/
+venv/
+env/
+
+# --- Sistema operativo / editores ---
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# --- Material sensible efimero ---
+# El pair record (cert/llave) se vuelca a un temporal con chmod 600 y se borra
+# en finally; NUNCA debe quedar ni versionarse. Estos patrones son un seguro.
+*.pem
+*.p12
+*.pfx
+*.key
+*.mobileprovision
+pulseboot-*.pem
+
+# --- Evidencia de validacion de hardware (local, no se versiona) ---
+tests/integration/evidence/
+*.evidence.json
+
+# --- Aislamiento de otros agentes ---
+.gemini/
+GEMINI.md
+
+# --- Higiene de publicacion: solo se publica codigo + tests + README + LICENSE ---
+# Documentacion interna de proceso y tooling de desarrollo no se versiona.
+docs/
+.claude/
+.claudeignore
+START-HERE.md
