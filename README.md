@@ -247,8 +247,8 @@ python3 -m unittest discover -s tests -p "test_*.py"
   Si te sirvio Pulseboot, dejale una estrella y no olvides seguirnos 👇
 </p>
 <p align="center">
-  <a href="https://instagram.com/lomejordeia">
-    <img src="https://img.shields.io/badge/S%C3%ADguenos%20en%20Instagram-%40lomejordeia-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Siguenos en Instagram @lomejordeia"/>
+  <a href="https://instagram.com/luviandev">
+    <img src="https://img.shields.io/badge/S%C3%ADguenos%20en%20Instagram-%40luviandev-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Siguenos en Instagram @luviandev"/>
   </a>
 </p>
 
